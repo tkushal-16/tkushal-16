@@ -3,7 +3,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:002B55,100:008CFF&height=200&section=header&text=T%20Kushal&fontSize=55&fontColor=FFFFFF&fontAlignY=35&desc=Building%20Reliable%20Backend%20Systems&descAlignY=55&descSize=17&animation=fadeIn" width="100%" />
 </p>
 
-<h1 align="center">Hey there! 👋</h1>
+<h1 align="center">Hey there! I'm T KUSHAL 👋</h1>
 
 <h3 align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00A3FF&center=true&vCenter=true&width=650&lines=Software+Engineer;Java+%7C+Spring+Boot+Developer;Python+%7C+Django+Developer;Backend+Systems+%7C+Real-Time+Applications;Turning+Ideas+Into+Reliable+Software" alt="Typing SVG" />
