@@ -72,10 +72,17 @@ I enjoy understanding how systems work under the hood, solving complex engineeri
   <img width="60%" src="https://github-readme-streak-stats.herokuapp.com/?user=tkushal-16&theme=dark&background=0D1117&border=30363D&stroke=30363D&ring=00A3FF&fire=38BDF8&currStreakNum=FFFFFF&sideNums=00A3FF&currStreakLabel=00A3FF&sideLabels=8B949E&dates=8B949E" />
 </p>
 
+
 ## 📈 Actual Contribution Activity
 
 <p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=tkushal-16&bg_color=0D1117&color=00A3FF&line=008CFF&point=FFFFFF&area=true&area_color=003B70&hide_border=true" />
+  <a href="https://github.com/tkushal-16">
+    <img
+      width="95%"
+      src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=tkushal-16&bg_color=0D1117&color=00A3FF&line=008CFF&point=FFFFFF&area=true&area_color=003B70&hide_border=true"
+      alt="GitHub Contribution Activity"
+    />
+  </a>
 </p>
 
 
