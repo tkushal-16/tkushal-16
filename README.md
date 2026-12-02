@@ -1,6 +1,6 @@
  <!-- Animated Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:002B55,100:008CFF&height=200&section=header&text=T%20Kushal&fontSize=55&fontColor=FFFFFF&fontAlignY=35&desc=Building%20Reliable%20Backend%20Systems&descAlignY=55&descSize=17&animation=fadeIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:002B55,100:008CFF&height=200&section=header&text=T%20Kushal&fontSize=55&fontColor=FFFFFF&fontAlignY=35&desc=Software%20Engineer%20[Backend%20Development]&descAlignY=55&descSize=17&animation=fadeIn" width="100%" />
 </p>
 
 <h1 align="center">Hey there! I'm T KUSHAL 👋</h1>
@@ -121,7 +121,7 @@ I enjoy understanding how systems work under the hood, solving complex engineeri
 <br/>
 
 <p align="center">
-  <a href="https://drive.google.com/file/d/1XeZGcTGaTvsgdyqbzot2C81ETCGgOGF_/view?usp=sharing">
+  <a href="https://drive.google.com/file/d/1hLd2J4S3X8wdRH7V4okx0LGeojv4PCX5/view?usp=drive_link">
     <img src="https://img.shields.io/badge/▣%20VIEW%20RESUME-0078D4?style=for-the-badge" alt="View Resume"/>
   </a>
   &nbsp;&nbsp;
